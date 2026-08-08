@@ -1,5 +1,6 @@
 import React from 'react';
 import { Flame, Sparkles, ArrowRight } from 'lucide-react';
+import roasterImg from '../../assets/images/coffee_roaster_craft_1786133882579.jpg';
 
 export const RoastersScene: React.FC = () => {
   return (
@@ -50,7 +51,7 @@ export const RoastersScene: React.FC = () => {
           {/* Card 2 with Image */}
           <div className="w-80 sm:w-96 rounded-2xl overflow-hidden relative group border border-[#3E2723]">
             <img
-              src="/src/assets/images/coffee_roaster_craft_1786133882579.jpg"
+              src={roasterImg}
               alt="Drum coffee roaster tumbling beans"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 min-h-[280px]"
               referrerPolicy="no-referrer"

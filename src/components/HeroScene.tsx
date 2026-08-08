@@ -2,6 +2,9 @@ import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
 import { ArrowDown, ShoppingBag, Sparkles, Compass } from 'lucide-react';
 import { AnimatedHeadline } from './AnimatedHeadline';
+import heroImg from '../assets/images/hero_font_coffeebar_1786133845442.jpg';
+import baristaImg from '../assets/images/barista_espresso_pour_1786133900290.jpg';
+import roasterImg from '../assets/images/coffee_roaster_craft_1786133882579.jpg';
 
 interface HeroSceneProps {
   onExplore: () => void;
@@ -40,7 +43,7 @@ export const HeroScene: React.FC<HeroSceneProps> = ({
           className="absolute inset-0 z-0 mix-blend-luminosity pointer-events-none"
         >
           <img
-            src="/src/assets/images/hero_font_coffeebar_1786133845442.jpg"
+            src={heroImg}
             alt="Font Coffee Bar interior in Fonthill"
             className="w-full h-full object-cover object-center"
             referrerPolicy="no-referrer"
@@ -69,7 +72,7 @@ export const HeroScene: React.FC<HeroSceneProps> = ({
           <div className="grid grid-cols-3 gap-3 sm:gap-6 max-w-2xl w-full mb-6">
             <div className="h-28 sm:h-40 rounded-t-full rounded-b-2xl overflow-hidden border border-[#5E9B8B]/30 shadow-2xl relative bg-[#1a0f0a] group">
               <img
-                src="/src/assets/images/hero_font_coffeebar_1786133845442.jpg"
+                src={heroImg}
                 alt="Font Coffee Bar interior"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 referrerPolicy="no-referrer"
@@ -79,7 +82,7 @@ export const HeroScene: React.FC<HeroSceneProps> = ({
 
             <div className="h-32 sm:h-48 rounded-t-full rounded-b-2xl overflow-hidden border border-[#5E9B8B]/50 shadow-2xl relative bg-[#1a0f0a] -mt-2 group">
               <img
-                src="/src/assets/images/barista_espresso_pour_1786133900290.jpg"
+                src={baristaImg}
                 alt="Golden espresso pour"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 referrerPolicy="no-referrer"
@@ -89,7 +92,7 @@ export const HeroScene: React.FC<HeroSceneProps> = ({
 
             <div className="h-28 sm:h-40 rounded-t-full rounded-b-2xl overflow-hidden border border-[#5E9B8B]/30 shadow-2xl relative bg-[#1a0f0a] group">
               <img
-                src="/src/assets/images/coffee_roaster_craft_1786133882579.jpg"
+                src={roasterImg}
                 alt="Fresh coffee roast"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 referrerPolicy="no-referrer"

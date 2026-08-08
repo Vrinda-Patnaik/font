@@ -2,6 +2,7 @@ import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
 import { Mountain, TreeDeciduous } from 'lucide-react';
 import { AnimatedHeadline } from '../AnimatedHeadline';
+import coffeePlantImg from '../../assets/images/coffee_plant_cherries_1786133870537.jpg';
 
 export const CoffeePlantScene: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -90,7 +91,7 @@ export const CoffeePlantScene: React.FC = () => {
           >
             <div className="relative z-10 w-full max-w-md h-[250px] sm:h-[420px] rounded-t-[100px] sm:rounded-t-[140px] rounded-b-3xl overflow-hidden shadow-2xl border border-[#51D1C5]/30 bg-[#0d0a09]">
               <img
-                src="/src/assets/images/coffee_plant_cherries_1786133870537.jpg"
+                src={coffeePlantImg}
                 alt="Ripe coffee cherries on tropical shade-grown plant"
                 className="w-full h-full object-cover object-center"
                 referrerPolicy="no-referrer"

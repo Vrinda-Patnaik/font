@@ -2,6 +2,7 @@ import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
 import { MapPin, Heart } from 'lucide-react';
 import { AnimatedHeadline } from '../AnimatedHeadline';
+import heroImg from '../../assets/images/hero_font_coffeebar_1786133845442.jpg';
 
 export const FonthillScene: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -83,7 +84,7 @@ export const FonthillScene: React.FC = () => {
           >
             <div className="relative z-10 w-full max-w-md h-[250px] sm:h-[420px] rounded-t-[100px] sm:rounded-t-[140px] rounded-b-3xl overflow-hidden shadow-2xl border-4 border-[#E8DFC8] bg-[#2C1E16]">
               <img
-                src="/src/assets/images/hero_font_coffeebar_1786133845442.jpg"
+              src={heroImg}
                 alt="Fonthill morning coffee culture"
                 className="w-full h-full object-cover object-center"
                 referrerPolicy="no-referrer"

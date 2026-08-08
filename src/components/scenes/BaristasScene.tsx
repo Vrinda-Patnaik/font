@@ -1,5 +1,6 @@
 import React from 'react';
 import { Coffee, Droplets } from 'lucide-react';
+import baristaImg from '../../assets/images/barista_espresso_pour_1786133900290.jpg';
 
 export const BaristasScene: React.FC = () => {
   return (
@@ -12,7 +13,7 @@ export const BaristasScene: React.FC = () => {
         <div className="lg:col-span-6 relative">
           <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-[#FBF8F3]">
             <img
-              src="/src/assets/images/barista_espresso_pour_1786133900290.jpg"
+              src={baristaImg}
               alt="Barista pouring latte art at Font Coffee Bar"
               className="w-full h-[450px] object-cover hover:scale-105 transition-transform duration-700"
               referrerPolicy="no-referrer"

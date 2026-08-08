@@ -2,6 +2,9 @@ import React, { useRef, useState, useEffect } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
 import { Users, Flame, Coffee, Sparkles, ChevronLeft, ChevronRight } from 'lucide-react';
 import { AnimatedHeadline } from '../AnimatedHeadline';
+import coffeePlantImg from '../../assets/images/coffee_plant_cherries_1786133870537.jpg';
+import roasterImg from '../../assets/images/coffee_roaster_craft_1786133882579.jpg';
+import baristaImg from '../../assets/images/barista_espresso_pour_1786133900290.jpg';
 
 export const HorizontalCraftJourney: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -115,7 +118,7 @@ export const HorizontalCraftJourney: React.FC = () => {
               <div className="lg:col-span-6 relative flex justify-center">
                 <div className="w-full max-w-md h-[200px] sm:h-[320px] lg:h-[400px] rounded-t-[100px] sm:rounded-t-[140px] rounded-b-3xl overflow-hidden shadow-2xl border border-[#C86D51]/30 bg-[#1A100C]">
                   <img
-                    src="/src/assets/images/coffee_plant_cherries_1786133870537.jpg"
+                    src={coffeePlantImg}
                     alt="Generational coffee farming harvest"
                     className="w-full h-full object-cover object-center"
                     referrerPolicy="no-referrer"
@@ -180,7 +183,7 @@ export const HorizontalCraftJourney: React.FC = () => {
               <div className="lg:col-span-6 relative flex justify-center">
                 <div className="w-full max-w-md h-[200px] sm:h-[320px] lg:h-[400px] rounded-t-[100px] sm:rounded-t-[140px] rounded-b-3xl overflow-hidden shadow-2xl border border-[#5E9B8B]/30 bg-[#0d0a09]">
                   <img
-                    src="/src/assets/images/coffee_roaster_craft_1786133882579.jpg"
+                    src={roasterImg}
                     alt="Precision small-batch coffee roasting craft"
                     className="w-full h-full object-cover object-center"
                     referrerPolicy="no-referrer"
@@ -239,7 +242,7 @@ export const HorizontalCraftJourney: React.FC = () => {
               <div className="lg:col-span-6 relative flex justify-center">
                 <div className="w-full max-w-md h-[200px] sm:h-[320px] lg:h-[400px] rounded-t-[100px] sm:rounded-t-[140px] rounded-b-3xl overflow-hidden shadow-2xl border border-[#5E9B8B]/40 bg-[#0d0a09]">
                   <img
-                    src="/src/assets/images/barista_espresso_pour_1786133900290.jpg"
+                    src={baristaImg}
                     alt="Barista crafting golden espresso pour in Fonthill"
                     className="w-full h-full object-cover object-center"
                     referrerPolicy="no-referrer"

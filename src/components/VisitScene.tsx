@@ -1,6 +1,7 @@
 import React from 'react';
 import { MapPin, Phone, Clock, Instagram, Navigation as NavIcon, ShoppingBag, ArrowUpRight } from 'lucide-react';
 import { AnimatedHeadline } from './AnimatedHeadline';
+import heroImg from '../assets/images/hero_font_coffeebar_1786133845442.jpg';
 
 interface VisitSceneProps {
   onOpenOrder: () => void;
@@ -58,7 +59,7 @@ export const VisitScene: React.FC<VisitSceneProps> = ({ onOpenOrder }) => {
 
                 <div className="w-20 h-24 rounded-t-full rounded-b-xl overflow-hidden border border-[#5E9B8B]/30 shrink-0 hidden sm:block bg-[#1A100C]">
                   <img
-                    src="/src/assets/images/hero_font_coffeebar_1786133845442.jpg"
+                    src={heroImg}
                     alt="Font Coffee Bar"
                     className="w-full h-full object-cover"
                     referrerPolicy="no-referrer"

@@ -2,6 +2,7 @@ import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
 import { Sun, Leaf } from 'lucide-react';
 import { AnimatedHeadline } from '../AnimatedHeadline';
+import fruitBeltImg from '../../assets/images/niagara_fruit_belt_1786133856764.jpg';
 
 export const FruitBeltScene: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -51,7 +52,7 @@ export const FruitBeltScene: React.FC = () => {
           >
             <div className="relative z-10 w-full max-w-md h-[250px] sm:h-[420px] rounded-t-[100px] sm:rounded-t-[140px] rounded-b-3xl overflow-hidden shadow-2xl border border-[#8A9A86]/40 bg-[#1A100C]">
               <img
-                src="/src/assets/images/niagara_fruit_belt_1786133856764.jpg"
+                src={fruitBeltImg}
                 alt="Niagara Region Fruit Belt landscape"
                 className="w-full h-full object-cover object-center"
                 referrerPolicy="no-referrer"
