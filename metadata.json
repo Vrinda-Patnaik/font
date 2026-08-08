@@ -1,0 +1,6 @@
+{
+  "name": "Font Coffee Bar — Fonthill, ON",
+  "description": "An editorial, scene-by-scene digital coffee experience for Font Coffee Bar in Fonthill, ON. Journey from Niagara fruit belt to your cup, curated menu, seasonal drinks, mock order flow, and visit details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
